@@ -1,0 +1,86 @@
+[
+  {
+    "id": "wheels-stock",
+    "category": "wheels",
+    "name": "Stock Steel",
+    "description": "Factory steel wheels.",
+    "compatibleCars": ["solara-nimbus", "rocky-trailhead"]
+  },
+  {
+    "id": "wheels-sport",
+    "category": "wheels",
+    "name": "Sport Alloy",
+    "description": "Lightweight 5-spoke alloy wheels.",
+    "compatibleCars": ["solara-nimbus", "solara-apex"]
+  },
+  {
+    "id": "wheels-chrome",
+    "category": "wheels",
+    "name": "Chrome Spinner",
+    "description": "Polished chrome wheels with deep dish.",
+    "compatibleCars": "all"
+  },
+  {
+    "id": "wheels-offroad",
+    "category": "wheels",
+    "name": "Off-Road",
+    "description": "Reinforced wheels with all-terrain tires.",
+    "compatibleCars": ["rocky-trailhead"]
+  },
+  {
+    "id": "spoiler-lip",
+    "category": "spoiler",
+    "name": "Lip Spoiler",
+    "description": "Subtle trunk-mounted lip spoiler.",
+    "compatibleCars": ["solara-nimbus", "solara-apex"]
+  },
+  {
+    "id": "spoiler-wing",
+    "category": "spoiler",
+    "name": "Wing Spoiler",
+    "description": "High-mount performance wing.",
+    "compatibleCars": ["solara-apex"]
+  },
+  {
+    "id": "bodykit-street",
+    "category": "bodyKit",
+    "name": "Street Kit",
+    "description": "Front splitter, side skirts, and rear diffuser.",
+    "compatibleCars": ["solara-nimbus", "solara-apex"]
+  },
+  {
+    "id": "bodykit-offroad",
+    "category": "bodyKit",
+    "name": "Off-Road Kit",
+    "description": "Rock sliders, skid plate, and fender flares.",
+    "compatibleCars": ["rocky-trailhead"]
+  },
+  {
+    "id": "exhaust-dual",
+    "category": "exhaust",
+    "name": "Dual Tip",
+    "description": "Dual polished exhaust tips.",
+    "compatibleCars": "all"
+  },
+  {
+    "id": "exhaust-quad",
+    "category": "exhaust",
+    "name": "Quad Tip",
+    "description": "Quad exhaust tips for a performance look.",
+    "compatibleCars": ["solara-apex"]
+  },
+  {
+    "id": "roof-rack",
+    "category": "roof",
+    "name": "Roof Rack",
+    "description": "Crossbar roof rack for cargo.",
+    "compatibleCars": ["rocky-trailhead"]
+  },
+  {
+    "id": "roof-sunroof",
+    "category": "roof",
+    "name": "Sunroof",
+    "description": "Tinted glass sunroof panel.",
+    "compatibleCars": ["solara-nimbus", "solara-apex"]
+  }
+]

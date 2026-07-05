@@ -1,0 +1,74 @@
+[
+  {
+    "id": "solara-nimbus",
+    "make": "Solara",
+    "model": "Nimbus",
+    "year": 2024,
+    "bodyType": "sedan",
+    "defaultColor": "#c0392b",
+    "dimensions": {
+      "length": 4.6,
+      "width": 1.8,
+      "height": 1.4,
+      "wheelbase": 2.7,
+      "groundClearance": 0.32
+    },
+    "compatibleMods": [
+      "wheels-stock",
+      "wheels-sport",
+      "wheels-chrome",
+      "spoiler-lip",
+      "bodykit-street",
+      "exhaust-dual",
+      "roof-sunroof"
+    ]
+  },
+  {
+    "id": "solara-apex",
+    "make": "Solara",
+    "model": "Apex",
+    "year": 2025,
+    "bodyType": "coupe",
+    "defaultColor": "#1c2833",
+    "dimensions": {
+      "length": 4.4,
+      "width": 1.85,
+      "height": 1.2,
+      "wheelbase": 2.6,
+      "groundClearance": 0.24
+    },
+    "compatibleMods": [
+      "wheels-sport",
+      "wheels-chrome",
+      "spoiler-lip",
+      "spoiler-wing",
+      "bodykit-street",
+      "exhaust-dual",
+      "exhaust-quad",
+      "roof-sunroof"
+    ]
+  },
+  {
+    "id": "rocky-trailhead",
+    "make": "Rocky",
+    "model": "Trailhead",
+    "year": 2024,
+    "bodyType": "suv",
+    "defaultColor": "#1e8449",
+    "dimensions": {
+      "length": 4.9,
+      "width": 1.95,
+      "height": 1.8,
+      "wheelbase": 2.85,
+      "groundClearance": 0.45
+    },
+    "compatibleMods": [
+      "wheels-stock",
+      "wheels-offroad",
+      "wheels-chrome",
+      "bodykit-offroad",
+      "exhaust-dual",
+      "roof-rack"
+    ]
+  }
+]
